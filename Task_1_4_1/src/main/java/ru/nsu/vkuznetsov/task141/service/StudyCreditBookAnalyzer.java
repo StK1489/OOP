@@ -46,7 +46,6 @@ public final class StudyCreditBookAnalyzer {
             }
         }
 
-        // Возвращаем ноль, если нет оценок.
         return gradesCnt == 0 ? NO_GRADES : (double) totalGrade / gradesCnt;
     }
 

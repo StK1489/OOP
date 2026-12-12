@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"ru.nsu.vkuznetsov.task151"},{"l":"ru.nsu.vkuznetsov.task151.block"},{"l":"ru.nsu.vkuznetsov.task151.container"},{"l":"ru.nsu.vkuznetsov.task151.core"},{"l":"ru.nsu.vkuznetsov.task151.inline"},{"l":"ru.nsu.vkuznetsov.task151.utils"}];updateSearchResults();

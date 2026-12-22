@@ -7,13 +7,14 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 import ru.nsu.vkuznetsov.task151.inline.Text;
+import ru.nsu.vkuznetsov.task151.utils.TableAlignment;
 
 class TableTest {
 
     @Test
     void rendersTableFromAssignment() {
         Table table = new Table.Builder()
-                .withAlignments(Table.ALIGN_RIGHT, Table.ALIGN_LEFT)
+                .withAlignments(TableAlignment.ALIGN_RIGHT, TableAlignment.ALIGN_LEFT)
                 .withRowLimit(8)
                 .addRow("Index", "Random")
                 .addRow(1, new Text.Bold("8"))
@@ -32,7 +33,7 @@ class TableTest {
 
     @Test
     void preservesCellContents() {
-        Table table = new Table.Builder().withAlignments(Table.ALIGN_CENTER)
+        Table table = new Table.Builder().withAlignments(TableAlignment.ALIGN_CENTER)
                 .addRow("Key").addRow(List.of(new Text("a|b\nc"))).build();
         assertEquals("| Key |\n|:---:|\n| a\\|b<br>c |", table.toString());
     }

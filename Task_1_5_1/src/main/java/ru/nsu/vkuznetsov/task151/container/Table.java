@@ -13,13 +13,6 @@ import ru.nsu.vkuznetsov.task151.utils.TableAlignment;
  */
 public final class Table extends Element {
 
-    /** Выравнивание по левому краю. */
-    public static final TableAlignment ALIGN_LEFT = TableAlignment.ALIGN_LEFT;
-    /** Выравнивание по правому краю. */
-    public static final TableAlignment ALIGN_RIGHT = TableAlignment.ALIGN_RIGHT;
-    /** Выравнивание по центру. */
-    public static final TableAlignment ALIGN_CENTER = TableAlignment.ALIGN_CENTER;
-
     private static final int MIN_WIDTH = 3;
 
     private final List<List<Element>> rows;
@@ -138,7 +131,8 @@ public final class Table extends Element {
         for (int i = 0; i < header.size(); i++) {
             int width = Math.max(MIN_WIDTH, header.get(i).toMarkdown().length());
             String dashes = "-".repeat(width);
-            TableAlignment alignment = i < alignments.size() ? alignments.get(i) : ALIGN_LEFT;
+            TableAlignment alignment = i < alignments.size()
+                ? alignments.get(i) : TableAlignment.ALIGN_LEFT;
             switch (alignment) {
                 case ALIGN_RIGHT -> result.append(" ").append(dashes).append(":|");
                 case ALIGN_CENTER -> result.append(":").append(dashes).append(":|");

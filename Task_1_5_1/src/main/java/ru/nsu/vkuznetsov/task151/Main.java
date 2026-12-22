@@ -11,6 +11,7 @@ import ru.nsu.vkuznetsov.task151.inline.Task;
 import ru.nsu.vkuznetsov.task151.inline.Text;
 import ru.nsu.vkuznetsov.task151.utils.HeadingLevel;
 import ru.nsu.vkuznetsov.task151.utils.ListType;
+import ru.nsu.vkuznetsov.task151.utils.TableAlignment;
 
 /**
  * Пример генерации документа Markdown.
@@ -27,7 +28,7 @@ public final class Main {
      */
     public static void main(String[] args) {
         Table.Builder tableBuilder = new Table.Builder()
-                .withAlignments(Table.ALIGN_RIGHT, Table.ALIGN_LEFT)
+                .withAlignments(TableAlignment.ALIGN_RIGHT, TableAlignment.ALIGN_LEFT)
                 .withRowLimit(8)
                 .addRow("Index", "Random");
 
